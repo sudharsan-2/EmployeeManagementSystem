@@ -1,0 +1,16 @@
+import axios from "axios";
+
+const API_URL=axios.create({
+  baseURL:"http://localhost:8080"
+
+})
+API_URL.interceptors.request.use((config)=>{
+const token=localStorage.getItem("token");
+if(token && !config.url.includes("/auth/")){
+  config.headers.Authorization=`Bearer ${token}`;
+}
+return config;
+
+})
+
+export default API_URL;

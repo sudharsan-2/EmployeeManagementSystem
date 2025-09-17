@@ -1,0 +1,149 @@
+/* ---------------- General Layout ---------------- */
+*{
+  padding: 0px;
+  margin: 0px;
+}
+.page-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #f4f6fb;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* ---------------- Form ---------------- */
+.employee-form {
+  background: #ffffff;
+  width: 420px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+  display: flex;
+  flex-direction: column;
+}
+
+.employee-form label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.employee-form input {
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.employee-form button {
+  background: #006eff;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.employee-form button:hover {
+  background: #0052cc;
+}
+
+/* ---------------- Table ---------------- */
+.employee-table-container {
+  width: 850px;
+  max-height: 320px; /* fixed height */
+  overflow-y: auto; /* scroll only inside */
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+  /* hide scrollbar but allow scroll */
+  scrollbar-width: none;   /* Firefox */
+  -ms-overflow-style: none;/* IE/Edge */
+}
+.employee-table-container::-webkit-scrollbar {
+  display: none;           /* Chrome/Safari */
+}
+
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.employee-table thead th {
+  position: sticky;
+  top: 0;
+  background: #006eff;
+  color: white;
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+  z-index: 1;
+}
+
+.employee-table tbody td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+/* ---------------- Buttons ---------------- */
+.btn-update,
+.btn-delete {
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-update {
+  background: #007bff;
+  color: white;
+}
+
+.btn-update:hover {
+  background: #0056b3;
+}
+
+.btn-delete {
+  background: #ff4d4d;
+  color: white;
+}
+
+.btn-delete:hover {
+  background: #cc0000;
+}
+/* ---------------- Top Bar ---------------- */
+.top-bar {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  padding: 15px 40px; /* increased spacing */
+  box-sizing: border-box;
+}
+
+.logout-btn {
+  background: #ff4d4d;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-right: 10px; /* keeps it away from edge */
+}
+
+.logout-btn:hover {
+  background: #cc0000;
+}
